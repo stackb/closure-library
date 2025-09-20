@@ -6,8 +6,6 @@ licenses(["notice"])
 
 closure_js_library(
     name = "all_js",
-    srcs = [],
-    lenient = True,
     exports = [
         ":deferred",
         ":deferredlist",
