@@ -1,0 +1,10 @@
+module(
+    name = "closure-library",
+    version = "1.0.0",
+)
+
+# -------------------------------------------------------------------
+# Bazel Dependencies
+# -------------------------------------------------------------------
+
+bazel_dep(name = "rules_closure", version = "0.15.0", repo_name = "io_bazel_rules_closure")

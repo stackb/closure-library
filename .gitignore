@@ -28,3 +28,9 @@ alltests.js
 closure/goog/deps.js
 closure/goog/deps_with_tests.js
 
+# Bazel related
+/bazel-*
+MODULE.bazel.lock
+
+# VSCode related
+/.vscode/
