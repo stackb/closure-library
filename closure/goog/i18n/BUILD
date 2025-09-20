@@ -7,7 +7,6 @@ licenses(["notice"])
 closure_js_library(
     name = "jstests_deps",
     testonly = 1,
-    lenient = True,
     exports = [
         ":bidi",
         ":bidiformatter",
@@ -49,6 +48,7 @@ closure_js_library(
         ":timezone",
         ":uchar",
         ":ucharnames",
+        "//closure/goog:base",
         "//closure/goog/date",
         "//closure/goog/date:daterange",
         "//closure/goog/date:utcdatetime",
@@ -65,7 +65,6 @@ closure_js_library(
         "//closure/goog/useragent",
         "//closure/goog/useragent:product",
         "//closure/goog/useragent:product_isversion",
-        "//closure/goog:base",
     ],
 )
 

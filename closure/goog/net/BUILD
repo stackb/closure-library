@@ -308,6 +308,7 @@ closure_js_library(
 
 closure_js_library(
     name = "mockiframeio",
+    testonly = True,
     srcs = ["mockiframeio.js"],
     lenient = True,
     deps = [

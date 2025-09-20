@@ -21,7 +21,8 @@ closure_js_library(
         "//closure/goog/i18n:bidi",
         "//closure/goog/string:const",
         "//closure/goog/uri",
-        "//third_party/javascript/safevalues",
+        # TODO(pcj): where is the replacement for this?
+        # "//third_party/javascript/safevalues/dom",
     ],
 )
 

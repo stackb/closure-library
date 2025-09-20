@@ -6,8 +6,6 @@ licenses(["notice"])
 
 closure_js_library(
     name = "useragent",
-    srcs = [],
-    lenient = True,
     exports = [
         ":browser",
         ":device",
@@ -96,7 +94,7 @@ closure_js_library(
     deps = [
         "//closure/goog/array",
         "//closure/goog/debug:deepfreeze",
-        "//closure/goog/debug:deepfreeze_js",
+        # "//closure/goog/debug:deepfreeze_js",
     ],
 )
 

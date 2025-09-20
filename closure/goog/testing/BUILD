@@ -289,6 +289,7 @@ closure_js_library(
 closure_js_library(
     name = "mockmatchers",
     testonly = True,
+    srcs = ["mockmatchers.js"],
     lenient = True,
     exports = [":mock"],
 )
