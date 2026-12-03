@@ -48,7 +48,7 @@ closure_js_library(
         ":timezone",
         ":uchar",
         ":ucharnames",
-        "//closure/goog:base",
+        # "//closure/goog:base",
         "//closure/goog/date",
         "//closure/goog/date:daterange",
         "//closure/goog/date:utcdatetime",

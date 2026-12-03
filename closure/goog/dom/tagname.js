@@ -42,7 +42,6 @@ goog.dom.TagName = class {
     return /** @type {?} */ (name);
   }
 
-  /** @suppress {unusedPrivateMembers} */
   constructor() {
     /** @private {null} */
     this.googDomTagName_doNotImplementThisTypeOrElse_;
@@ -60,7 +59,7 @@ goog.dom.TagName = class {
    * @override
    * @return {string}
    */
-  toString() {}
+  toString() { }
 };
 
 

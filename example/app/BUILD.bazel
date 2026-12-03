@@ -1,0 +1,47 @@
+load(
+    "@rules_closure//closure:defs.bzl",
+    "closure_js_binary",
+    "closure_js_library",
+)
+
+closure_js_library(
+    name = "app",
+    srcs = [
+        "app.js",
+    ],
+    # no_closure_library = True,
+    deps = [
+        # "//closure/goog:base",
+        "//closure/goog/array",
+        "//closure/goog/dom",
+        "//closure/goog/ui:component",
+    ],
+)
+
+closure_js_library(
+    name = "main",
+    srcs = ["main.js"],
+    suppress = [
+        "closureDepMethodUsageChecks",
+        "useOfGoogProvide",
+    ],
+    deps = [":app"],
+)
+
+closure_js_binary(
+    name = "bundle",
+    compilation_level = "ADVANCED",
+    debug = True,
+    defs = [
+        "--define=APP_NAME=example",
+    ],
+    entry_points = ["goog:example.main"],
+    output_wrapper = "(function(){%output%}).call(this);",
+    # suppress_on_all_sources_in_transitive_closure = [
+    #     "JSC_MISSING_REQUIRE_TYPE_IN_PROVIDES_FILE",
+    #     "JSC_MISSING_REQUIRE_IN_PROVIDES_FILE",
+    #     "JSC_USE_OF_GOOG_PROVIDE",
+    #     "JSC_DEPRECATED_PROP_REASON",
+    # ],
+    deps = [":main"],
+)
